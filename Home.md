@@ -1,4 +1,4 @@
-##**Party Data Model**## 
+**Party Data Model**
 “Party”:
 {
 “partyId” : “01bhavna”,
