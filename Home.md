@@ -2,8 +2,11 @@
 
 “Party”:
 {
+
 “partyId” : “01bhavna”,
-“partyTypeId” : “PERSON”
+
+“partyTypeId” : “PERSON”,
+
 “customer”:
 {
 “customerPartyId” : “01bhavna”,
