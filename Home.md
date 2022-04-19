@@ -9,11 +9,15 @@
 
 “customer”:
 {
+
 “customerPartyId” : “01bhavna”,
+
 “firstName” : “bhavna”,
-“lastName” : “gawhade”,
-“personalTitle” : “Ms.”,
-“gender” : “female”,
+
+“lastName”: “gawhade”,
+
+“gender”: “female”,
+
 “birthDate” : “29-02-2000”,
 “height” : “175”,
 “weight” : “50”,
