@@ -19,52 +19,98 @@
 “gender”: “female”,
 
 “birthDate” : “29-02-2000”,
+
 “height” : “175”,
+
 “weight” : “50”,
+
 “occupation” : “Software Engineer”
+
 }
+
 "roleType”:
+
 {
+
 “roleTypeId” : “Customer”,
+
 }
+
 “partyRole” :
+
 {
+
 “partyId” : “01bhavna”,
+
 “roleTypeId” : “Customer”
+
 }
+
 “contactMech” :
+
 {
+
 “contactMechId” : “GENERAL_01”,
+
 “contactMechTypeId” : “POSTAL_ADDRESS”
+
 }
+
 "postalAddress” :
+
 {
+
 “contactMechId” : “GENERAL2022”,
-“toName” : “bhavna gawhade”,
-“address1” : “At Betul”,
-“city” : “Betul”,
+
+“toName”: “bhavna gawhade”,
+
+“address1”: “At Betul”,
+
+“city”: “Betul”,
+
 “postalCode” : “486664”,
+
 “countryGeoId” : “IND”
+
 “stateProvinceGeoId” : “MP”
+
 }
+
 “partyContactMech” :
+
 {
+
 “partyId” : “01bhavna”,
+
 “contactMechId” : “GENERAL_01”
+
 “fromDate” : “2022-04-13 00:00:00.000”
+
 }
+
 “ContactMech” :
+
 {
+
 “contactMechId” : “EMAIL_01”,
+
 “contactMechTypeId” : “EMAIL_ADDRESS”,
+
 “infoString” : “gawhade@gmail.com”
+
 }
+
 “PartyContactMech” :
+
 {
+
 “partyId” : “01bhavna”,
+
 “contactMechId” : “EMAIL_01”
+
 “fromDate” : “2022-04-10 00:00:00.000”
 }
+
 }
 
 ## **Queries to insert the data** ## 
